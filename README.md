@@ -116,7 +116,7 @@ Streamlit Application
 Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/dhruvg308/Movies-Recommendation-System.git
 ```
 
 Install dependencies
