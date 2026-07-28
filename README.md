@@ -130,19 +130,7 @@ Run the application
 ```bash
 streamlit run app.py
 ```
-
 ---
-
-## 📸 Screenshots
-
-Add screenshots of:
-
-- Home Page
-- Recommendation Results
-- Streamlit Interface
-
----
-
 ## 📚 Dataset
 
 TMDB 5000 Movie Dataset
